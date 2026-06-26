@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Grid Practice</title>
+  <link rel="stylesheet" href="grid.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1>CSS Grid Practice</h1>
+    <p>Examples for tasks 1–20 using CSS Grid.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Task 1: 6 Boxes in 3 Columns</h2>
+      <div class="grid grid-3col gap-20 task1">
+        <div class="grid-item"><span>1</span></div>
+        <div class="grid-item"><span>2</span></div>
+        <div class="grid-item"><span>3</span></div>
+        <div class="grid-item"><span>4</span></div>
+        <div class="grid-item"><span>5</span></div>
+        <div class="grid-item"><span>6</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 2: 2 × 2 Grid</h2>
+      <div class="grid grid-2x2 task2">
+        <div class="grid-item"><img src="https://picsum.photos/seed/task2-1/250/130" alt="Card A"><span>A</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task2-2/250/130" alt="Card B"><span>B</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task2-3/250/130" alt="Card C"><span>C</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task2-4/250/130" alt="Card D"><span>D</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 3: 4 Columns, 8 Items</h2>
+      <div class="grid grid-4col gap-20 task3">
+        <div class="grid-item"><img src="https://picsum.photos/seed/task3-1/240/120" alt="Item 1"><span>1</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task3-2/240/120" alt="Item 2"><span>2</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task3-3/240/120" alt="Item 3"><span>3</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task3-4/240/120" alt="Item 4"><span>4</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task3-5/240/120" alt="Item 5"><span>5</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task3-6/240/120" alt="Item 6"><span>6</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task3-7/240/120" alt="Item 7"><span>7</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task3-8/240/120" alt="Item 8"><span>8</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 4: Image Gallery</h2>
+      <div class="grid grid-3col gap-12 image-gallery">
+        <img src="https://picsum.photos/seed/gallery1/320/220" alt="Gallery 1">
+        <img src="https://picsum.photos/seed/gallery2/320/220" alt="Gallery 2">
+        <img src="https://picsum.photos/seed/gallery3/320/220" alt="Gallery 3">
+        <img src="https://picsum.photos/seed/gallery4/320/220" alt="Gallery 4">
+        <img src="https://picsum.photos/seed/gallery5/320/220" alt="Gallery 5">
+        <img src="https://picsum.photos/seed/gallery6/320/220" alt="Gallery 6">
+        <img src="https://picsum.photos/seed/gallery7/320/220" alt="Gallery 7">
+        <img src="https://picsum.photos/seed/gallery8/320/220" alt="Gallery 8">
+        <img src="https://picsum.photos/seed/gallery9/320/220" alt="Gallery 9">
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 5: Student Cards</h2>
+      <div class="grid grid-3col gap-20 student-cards">
+        <article class="student-card">
+          <img src="https://picsum.photos/seed/student1/320/220" alt="Student photo">
+          <h3>Aisha Khan</h3>
+          <p>Computer Science</p>
+          <p>Roll: 1023</p>
+        </article>
+        <article class="student-card">
+          <img src="https://picsum.photos/seed/student2/320/220" alt="Student photo">
+          <h3>Ravi Patel</h3>
+          <p>Business</p>
+          <p>Roll: 1058</p>
+        </article>
+        <article class="student-card">
+          <img src="https://picsum.photos/seed/student3/320/220" alt="Student photo">
+          <h3>Leila Ahmed</h3>
+          <p>Design</p>
+          <p>Roll: 1102</p>
+        </article>
+        <article class="student-card">
+          <img src="https://picsum.photos/seed/student4/320/220" alt="Student photo">
+          <h3>Omar Ali</h3>
+          <p>Engineering</p>
+          <p>Roll: 1134</p>
+        </article>
+        <article class="student-card">
+          <img src="https://picsum.photos/seed/student5/320/220" alt="Student photo">
+          <h3>Sofia Liu</h3>
+          <p>Mathematics</p>
+          <p>Roll: 1189</p>
+        </article>
+        <article class="student-card">
+          <img src="https://picsum.photos/seed/student6/320/220" alt="Student photo">
+          <h3>Mateo Cruz</h3>
+          <p>Marketing</p>
+          <p>Roll: 1221</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 6: 4×3 Grid</h2>
+      <div class="grid grid-4col gap-12 task6">
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-1/220/120" alt="Item 1"><span>1</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-2/220/120" alt="Item 2"><span>2</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-3/220/120" alt="Item 3"><span>3</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-4/220/120" alt="Item 4"><span>4</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-5/220/120" alt="Item 5"><span>5</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-6/220/120" alt="Item 6"><span>6</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-7/220/120" alt="Item 7"><span>7</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-8/220/120" alt="Item 8"><span>8</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-9/220/120" alt="Item 9"><span>9</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-10/220/120" alt="Item 10"><span>10</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-11/220/120" alt="Item 11"><span>11</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task6-12/220/120" alt="Item 12"><span>12</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 7: Different Column Sizes</h2>
+      <div class="grid grid-task7 gap-16">
+        <div class="panel"><img src="https://picsum.photos/seed/col1/320/140" alt="Fixed column"><span>150px column</span></div>
+        <div class="panel"><img src="https://picsum.photos/seed/col2/320/140" alt="Flexible column"><span>2fr column</span></div>
+        <div class="panel"><img src="https://picsum.photos/seed/col3/320/140" alt="Flexible column"><span>1fr column</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 8: Pricing Table</h2>
+      <div class="grid grid-3col gap-20 pricing-grid">
+        <div class="pricing-plan"><img src="https://picsum.photos/seed/price1/320/140" alt="Basic plan"><h3>Basic</h3><p>$9</p><ul><li>1 project</li><li>Email support</li></ul></div>
+        <div class="pricing-plan"><img src="https://picsum.photos/seed/price2/320/140" alt="Standard plan"><h3>Standard</h3><p>$19</p><ul><li>5 projects</li><li>Priority support</li></ul></div>
+        <div class="pricing-plan"><img src="https://picsum.photos/seed/price3/320/140" alt="Premium plan"><h3>Premium</h3><p>$39</p><ul><li>Unlimited</li><li>Dedicated support</li></ul></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 9: Grid Gap & Alignment</h2>
+      <div class="grid grid-4col gap-30 task9">
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-1/220/120" alt="1"><span>1</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-2/220/120" alt="2"><span>2</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-3/220/120" alt="3"><span>3</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-4/220/120" alt="4"><span>4</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-5/220/120" alt="5"><span>5</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-6/220/120" alt="6"><span>6</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-7/220/120" alt="7"><span>7</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-8/220/120" alt="8"><span>8</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-9/220/120" alt="9"><span>9</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-10/220/120" alt="10"><span>10</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-11/220/120" alt="11"><span>11</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task9-12/220/120" alt="12"><span>12</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 10: Center All Grid Items</h2>
+      <div class="center-grid task10">
+        <div class="grid-item"><img src="https://picsum.photos/seed/task10-1/180/100" alt="Center"><span>Center</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task10-2/180/100" alt="Items"><span>Items</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task10-3/180/100" alt="Here"><span>Here</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 11: Alignment Variations</h2>
+      <div class="grid align-demo gap-16">
+        <div>
+          <h4>justify-items: start</h4>
+          <div class="align-box justify-start">
+            <div class="small-box"><img src="https://picsum.photos/seed/align1/80/40" alt="A"><span>A</span></div>
+            <div class="small-box"><img src="https://picsum.photos/seed/align2/80/40" alt="B"><span>B</span></div>
+          </div>
+        </div>
+        <div>
+          <h4>justify-items: center</h4>
+          <div class="align-box justify-center">
+            <div class="small-box"><img src="https://picsum.photos/seed/align3/80/40" alt="A"><span>A</span></div>
+            <div class="small-box"><img src="https://picsum.photos/seed/align4/80/40" alt="B"><span>B</span></div>
+          </div>
+        </div>
+        <div>
+          <h4>justify-items: end</h4>
+          <div class="align-box justify-end">
+            <div class="small-box"><img src="https://picsum.photos/seed/align5/80/40" alt="A"><span>A</span></div>
+            <div class="small-box"><img src="https://picsum.photos/seed/align6/80/40" alt="B"><span>B</span></div>
+          </div>
+        </div>
+        <div>
+          <h4>align-items: start</h4>
+          <div class="align-box align-start">
+            <div class="small-box tall"><img src="https://picsum.photos/seed/align7/80/40" alt="A"><span>A</span></div>
+            <div class="small-box"><img src="https://picsum.photos/seed/align8/80/40" alt="B"><span>B</span></div>
+          </div>
+        </div>
+        <div>
+          <h4>align-items: center</h4>
+          <div class="align-box align-center">
+            <div class="small-box tall"><img src="https://picsum.photos/seed/align9/80/40" alt="A"><span>A</span></div>
+            <div class="small-box"><img src="https://picsum.photos/seed/align10/80/40" alt="B"><span>B</span></div>
+          </div>
+        </div>
+        <div>
+          <h4>align-items: end</h4>
+          <div class="align-box align-end">
+            <div class="small-box tall"><img src="https://picsum.photos/seed/align11/80/40" alt="A"><span>A</span></div>
+            <div class="small-box"><img src="https://picsum.photos/seed/align12/80/40" alt="B"><span>B</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 12: Item Spanning 2 Columns</h2>
+      <div class="grid grid-4col gap-16 task12">
+        <div class="grid-item span-2"><img src="https://picsum.photos/seed/task12-1/480/160" alt="Span"><span>Spans 2 columns</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task12-2/220/120" alt="2"><span>2</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task12-3/220/120" alt="3"><span>3</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task12-4/220/120" alt="4"><span>4</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task12-5/220/120" alt="5"><span>5</span></div>
+        <div class="grid-item"><img src="https://picsum.photos/seed/task12-6/220/120" alt="6"><span>6</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 13: Dashboard Layout</h2>
+      <div class="dashboard-grid">
+        <header class="dashboard-area header">
+          <img src="https://picsum.photos/seed/dashboard-header/720/140" alt="Dashboard header">
+          <span>Dashboard Header</span>
+        </header>
+        <aside class="dashboard-area sidebar">
+          <img src="https://picsum.photos/seed/dashboard-sidebar/240/140" alt="Sidebar">
+          <span>Sidebar</span>
+        </aside>
+        <main class="dashboard-area main">
+          <img src="https://picsum.photos/seed/dashboard-main/420/140" alt="Main content">
+          <span>Main Content</span>
+        </main>
+        <footer class="dashboard-area footer">
+          <img src="https://picsum.photos/seed/dashboard-footer/720/120" alt="Footer">
+          <span>Footer</span>
+        </footer>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 14: Magazine Layout</h2>
+      <div class="magazine-grid gap-16">
+        <div class="magazine-item featured">
+          <img src="https://picsum.photos/seed/mag1/640/260" alt="Featured article">
+          <span>Featured Article</span>
+        </div>
+        <div class="magazine-item">
+          <img src="https://picsum.photos/seed/mag2/320/180" alt="Article 1">
+          <span>Article 1</span>
+        </div>
+        <div class="magazine-item">
+          <img src="https://picsum.photos/seed/mag3/320/180" alt="Article 2">
+          <span>Article 2</span>
+        </div>
+        <div class="magazine-item">
+          <img src="https://picsum.photos/seed/mag4/320/180" alt="Article 3">
+          <span>Article 3</span>
+        </div>
+        <div class="magazine-item">
+          <img src="https://picsum.photos/seed/mag5/320/180" alt="Article 4">
+          <span>Article 4</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 15: Product Showcase</h2>
+      <div class="grid grid-3col gap-16 showcase-grid">
+        <div class="product-featured">
+          <img src="https://picsum.photos/seed/prod-featured/640/240" alt="Featured product">
+          <span>Featured Product</span>
+        </div>
+        <div class="product-card">
+          <img src="https://picsum.photos/seed/prod-a/320/180" alt="Product A">
+          <span>Product A</span>
+        </div>
+        <div class="product-card">
+          <img src="https://picsum.photos/seed/prod-b/320/180" alt="Product B">
+          <span>Product B</span>
+        </div>
+        <div class="product-card">
+          <img src="https://picsum.photos/seed/prod-c/320/180" alt="Product C">
+          <span>Product C</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 16: Template Areas Layout</h2>
+      <div class="areas-grid areas-layout">
+        <header class="area header">
+          <img src="https://picsum.photos/seed/area-header/640/140" alt="Header area">
+          <span>Header</span>
+        </header>
+        <aside class="area sidebar">
+          <img src="https://picsum.photos/seed/area-sidebar/320/140" alt="Sidebar area">
+          <span>Sidebar</span>
+        </aside>
+        <main class="area main">
+          <img src="https://picsum.photos/seed/area-main/640/180" alt="Main area">
+          <span>Main</span>
+        </main>
+        <footer class="area footer">
+          <img src="https://picsum.photos/seed/area-footer/640/120" alt="Footer area">
+          <span>Footer</span>
+        </footer>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 17: Admin Dashboard</h2>
+      <div class="areas-grid admin-layout gap-16">
+        <header class="area header">
+          <img src="https://picsum.photos/seed/admin-header/960/140" alt="Admin header">
+          <span>Header</span>
+        </header>
+        <aside class="area menu">
+          <img src="https://picsum.photos/seed/admin-menu/320/180" alt="Menu">
+          <span>Menu</span>
+        </aside>
+        <main class="area content">
+          <img src="https://picsum.photos/seed/admin-content/480/180" alt="Content">
+          <span>Content</span>
+        </main>
+        <aside class="area ads">
+          <img src="https://picsum.photos/seed/admin-ads/320/180" alt="Ads">
+          <span>Ads</span>
+        </aside>
+        <footer class="area footer">
+          <img src="https://picsum.photos/seed/admin-footer/960/120" alt="Footer">
+          <span>Footer</span>
+        </footer>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 18: Blog Page</h2>
+      <div class="areas-grid blog-layout gap-16">
+        <header class="area header">
+          <img src="https://picsum.photos/seed/blog-header/960/140" alt="Blog header">
+          <span>Header</span>
+        </header>
+        <nav class="area nav">
+          <img src="https://picsum.photos/seed/blog-nav/960/120" alt="Navigation">
+          <span>Navigation</span>
+        </nav>
+        <main class="area main">
+          <img src="https://picsum.photos/seed/blog-main/960/220" alt="Main content">
+          <span>Main Content</span>
+        </main>
+        <aside class="area sidebar">
+          <img src="https://picsum.photos/seed/blog-sidebar/320/180" alt="Sidebar">
+          <span>Sidebar</span>
+        </aside>
+        <footer class="area footer">
+          <img src="https://picsum.photos/seed/blog-footer/960/100" alt="Footer">
+          <span>Footer</span>
+        </footer>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 19: Responsive Product Gallery</h2>
+      <div class="responsive-gallery">
+        <img src="https://picsum.photos/seed/res1/400/300" alt="Responsive 1">
+        <img src="https://picsum.photos/seed/res2/400/300" alt="Responsive 2">
+        <img src="https://picsum.photos/seed/res3/400/300" alt="Responsive 3">
+        <img src="https://picsum.photos/seed/res4/400/300" alt="Responsive 4">
+        <img src="https://picsum.photos/seed/res5/400/300" alt="Responsive 5">
+        <img src="https://picsum.photos/seed/res6/400/300" alt="Responsive 6">
+        <img src="https://picsum.photos/seed/res7/400/300" alt="Responsive 7">
+        <img src="https://picsum.photos/seed/res8/400/300" alt="Responsive 8">
+      </div>
+    </section>
+
+    <section>
+      <h2>Task 20: E-Commerce Homepage</h2>
+      <div class="homepage-grid gap-20">
+        <header class="home-area header">
+          <img src="https://picsum.photos/seed/store-header/960/140" alt="Store header">
+          <span>Store Header</span>
+        </header>
+        <nav class="home-area nav">
+          <img src="https://picsum.photos/seed/store-nav/960/120" alt="Navigation">
+          <span>Navigation</span>
+        </nav>
+        <section class="home-area hero">
+          <img src="https://picsum.photos/seed/store-hero/620/240" alt="Hero banner">
+          <span>Hero Banner</span>
+        </section>
+        <section class="home-area categories">
+          <img src="https://picsum.photos/seed/store-categories/320/180" alt="Categories">
+          <span>Categories</span>
+        </section>
+        <section class="home-area featured">
+          <img src="https://picsum.photos/seed/store-featured/640/220" alt="Featured products">
+          <span>Featured Products</span>
+        </section>
+        <aside class="home-area sidebar">
+          <img src="https://picsum.photos/seed/store-sidebar/320/220" alt="Sidebar">
+          <span>Sidebar</span>
+        </aside>
+        <section class="home-area reviews">
+          <img src="https://picsum.photos/seed/store-reviews/640/180" alt="Reviews">
+          <span>Customer Reviews</span>
+        </section>
+        <footer class="home-area footer">
+          <img src="https://picsum.photos/seed/store-footer/960/100" alt="Footer">
+          <span>Footer</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
